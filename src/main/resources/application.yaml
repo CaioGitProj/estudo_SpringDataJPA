@@ -12,7 +12,7 @@ spring:
     show-sql: true
     hibernate:
      # ddl-auto: update
-      ddl-auto: none
+      ddl-auto: none # Isso impede que o backend mude o banco de dados
     properties:
       hibernate.format_sql: true
 
